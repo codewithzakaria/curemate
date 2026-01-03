@@ -1,0 +1,26 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "603db5e9-6cd5-483c-9f6b-4310de27605d",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1766687266317"
+        }
+      },
+      "favorite": {
+        "name": "curemate",
+        "color": "color1"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {}
+      },
+      "connectionSecrets": "AAGXoGZ3tOVQQ/C11R3aa04Go+J5z9nOhAR7EOBxlQYzO+2QBd+nmG/9kQ7YAhhCh7CqgDvE7rFXdm1+SMdjvedarVqpEGNKSZuyTC9+RdRy5TDuI8HrYinTWBX/ECS1XvKiUlsG7QV/U+vxbyvb/FNi6PFMoL3SYZ+Wiz4x2O1MFtMVZxNwZZpcroI="
+    }
+  ]
+}
